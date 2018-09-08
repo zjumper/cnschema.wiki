@@ -8,7 +8,7 @@
 
 ### 3. publication类型及其has_technology属性
 
-从补充说明来看，publication的语义更接近于“期刊”这个概念，而不是学术界通常所说的“发表的论文或著作（Publication）”。cnschema中定义了Periodical概念 http://cnschema.org/Periodical，是否语义上更匹配？如果还不准确，也可以构造一个新的CreativeWork的子类类表示。
+从补充说明来看，publication的语义更接近于“期刊”这个概念，而不是学术界通常所说的“发表的论文或著作（Publication）”。cnschema中定义了Periodical概念 http://cnschema.org/Periodical ， 是否语义上更匹配？如果还不准确，也可以构造一个新的CreativeWork的子类类表示。
 
 另外，如果publication是期刊的话，用has_technology属性表示其关注的领域，似乎语义上有些歧义。因为并不是某期刊“拥有”某技术，而是它“关注”某技术。
 
