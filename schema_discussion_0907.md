@@ -4,6 +4,8 @@
 
 【CZ】: summary为标准文字描述、定义或主体官方介绍（200字内），desc会包含完整的富文本介绍及描述信息且并没有字数限制；如只保留一个，建议保留summary
 
+【Peng】：那最终我将summary属性映射到chschema的description属性就OK了。
+
 ### 2. sub_type属性的作用
 
 【Peng】：根据数据和补充说明，sub_type属性的意义是标识对象的行业分类或分类标签，用cnschema的category属性对应是否合适？
@@ -16,9 +18,13 @@
 
 【CZ】:Publications类别包含部分期刊，也包括任何的发表途径，与semanticsholar数据中的venue字段类似；在语义上与现有的cnschema中的publisher较为类似；在进行数据开放时有必要调整为更符合语义情景的名称
 
+【Peng】：我查了一下，cnschema中publisher（出版商）只是一个属性，其值域是Organization，所以也不合适。所以，我们需要新构造一个概念，比如Venue？
+
 另外，如果publication是期刊的话，用has_technology属性表示其关注的领域，似乎语义上有些歧义。因为并不是某期刊“拥有”某技术，而是它“关注”某技术。
 
 【CZ】是的，这个字段的命名在进行数据开放时有必要进行调整
+
+【Peng】：调整成focusTechnology如何？
 
 ### 4. Technology和Algorithm类型的关系
 
@@ -26,8 +32,13 @@
 
 【CZ】我们将technology类别作为一个总母类别，在其之下包括众多子分类，如：Algorithm, Model, Methodology, Task Domain, Element, Theory, Strategy..等等多种子分类（category），样例数据结构为了优化自身应用端调用使用了统一的technology label进行标注，在进行数据开放时可以调整拆分为多类具体的技术类别，如算法、模型、方法、人物领域、理论、策略、工艺等。
 
+【Peng】：这个我需要再考虑一下，也问问其他老师的建议。
+
+
 ### 5. UseCase和Example的区别
 
 【Peng】：对于产品（Product）的应用案例来说，Use Case和Example所表达的内容基本相同，是否可以合并成一个？比如UseCase？Example感觉过于宽泛，不够精确，容易引起误解。
 
 【CZ】UseCase的作用是一个分类类别(category），Example是具体的应用案例；此两类不太适合合并，但在进行数据开放时有必要调整为更符合语义情景的名称
+
+【Peng】：这个问题同样咨询一下其他老师吧。
