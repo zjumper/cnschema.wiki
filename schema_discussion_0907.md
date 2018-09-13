@@ -6,6 +6,8 @@
 
 【Peng】：那最终我将summary属性映射到chschema的description属性就OK了。
 
+【CZ】: 是的，可以；问题：如summary和desc同时出现时，是保留summary还是desc？
+
 ### 2. sub_type属性的作用
 
 【Peng】：根据数据和补充说明，sub_type属性的意义是标识对象的行业分类或分类标签，用cnschema的category属性对应是否合适？
@@ -20,11 +22,15 @@
 
 【Peng】：我查了一下，cnschema中publisher（出版商）只是一个属性，其值域是Organization，所以也不合适。所以，我们需要新构造一个概念，比如Venue？
 
+【CZ】: 添加新概念，或者也可以将publisher映射为一种特殊的organization
+
 另外，如果publication是期刊的话，用has_technology属性表示其关注的领域，似乎语义上有些歧义。因为并不是某期刊“拥有”某技术，而是它“关注”某技术。
 
 【CZ】是的，这个字段的命名在进行数据开放时有必要进行调整
 
 【Peng】：调整成focusTechnology如何？
+
+【CZ】: 可以的
 
 ### 4. Technology和Algorithm类型的关系
 
@@ -33,7 +39,6 @@
 【CZ】我们将technology类别作为一个总母类别，在其之下包括众多子分类，如：Algorithm, Model, Methodology, Task Domain, Element, Theory, Strategy..等等多种子分类（category），样例数据结构为了优化自身应用端调用使用了统一的technology label进行标注，在进行数据开放时可以调整拆分为多类具体的技术类别，如算法、模型、方法、人物领域、理论、策略、工艺等。
 
 【Peng】：这个我需要再考虑一下，也问问其他老师的建议。
-
 
 ### 5. UseCase和Example的区别
 
