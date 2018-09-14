@@ -14,6 +14,7 @@
 
 【CZ】: 可以的
 
+
 ### 3. publication类型及其has_technology属性
 
 【Peng】：从补充说明来看，publication的语义更接近于“期刊”这个概念，而不是学术界通常所说的“发表的论文或著作（Publication）”。cnschema中定义了Periodical概念 http://cnschema.org/Periodical ， 是否语义上更匹配？如果还不准确，也可以构造一个新的CreativeWork的子类类表示。
@@ -38,7 +39,7 @@
 
 【CZ】我们将technology类别作为一个总母类别，在其之下包括众多子分类，如：Algorithm, Model, Methodology, Task Domain, Element, Theory, Strategy..等等多种子分类（category），样例数据结构为了优化自身应用端调用使用了统一的technology label进行标注，在进行数据开放时可以调整拆分为多类具体的技术类别，如算法、模型、方法、人物领域、理论、策略、工艺等。
 
-【Peng】：这个我需要再考虑一下，也问问其他老师的建议。
+【Peng】：经过与OpenKG其他老师的讨论，建议把Technology和Algorithm合并到原有的Specialty概念中。
 
 ### 5. UseCase和Example的区别
 
@@ -46,4 +47,4 @@
 
 【CZ】UseCase的作用是一个分类类别(category），Example是具体的应用案例；此两类不太适合合并，但在进行数据开放时有必要调整为更符合语义情景的名称
 
-【Peng】：这个问题同样咨询一下其他老师吧。
+【Peng】：@CZ 能给出Example概念的实例数据么？样本数据里只有UseCase的实例数据。
