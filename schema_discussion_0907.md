@@ -8,12 +8,17 @@
 
 【CZ】: 是的，可以；问题：如summary和desc同时出现时，是保留summary还是desc？
 
+【Peng】：确定映射到category属性，并且优先使用summary值。
+
+CLOSED
+
 ### 2. sub_type属性的作用
 
 【Peng】：根据数据和补充说明，sub_type属性的意义是标识对象的行业分类或分类标签，用cnschema的category属性对应是否合适？
 
 【CZ】: 可以的
 
+CLOSED
 
 ### 3. publication类型及其has_technology属性
 
@@ -33,13 +38,19 @@
 
 【CZ】: 可以的
 
+【Peng】：根据与其他老师的讨论，创建新的Venue概念，结合问题4的讨论，将has_technology属性映射到现有的specialty属性。
+
+CLOSED
+
 ### 4. Technology和Algorithm类型的关系
 
 【Peng】：严格来说，technology技术和algorithm算法并没有必然的上下位关系吧？比如排序算法，很难说它是一种什么技术。通常我们理解都是说算法是数学、逻辑等理论研究的产物，而技术则一定是相对成熟稳定的操作方法、工艺等。我觉得完全可以把这两者的概念独立开，但是设计属性，让两者产生关联。
 
 【CZ】我们将technology类别作为一个总母类别，在其之下包括众多子分类，如：Algorithm, Model, Methodology, Task Domain, Element, Theory, Strategy..等等多种子分类（category），样例数据结构为了优化自身应用端调用使用了统一的technology label进行标注，在进行数据开放时可以调整拆分为多类具体的技术类别，如算法、模型、方法、人物领域、理论、策略、工艺等。
 
-【Peng】：经过与OpenKG其他老师的讨论，建议把Technology和Algorithm合并到原有的Specialty概念中。
+【Peng】：经过与OpenKG其他老师的讨论，建议把Technology和Algorithm合并到原有的Specialty概念中，再用category属性具体区分。
+
+CLOSED
 
 ### 5. UseCase和Example的区别
 
