@@ -59,3 +59,5 @@ CLOSED
 【CZ】UseCase的作用是一个分类类别(category），Example是具体的应用案例；此两类不太适合合并，但在进行数据开放时有必要调整为更符合语义情景的名称
 
 【Peng】：@CZ 能给出Example概念的实例数据么？样本数据里只有UseCase的实例数据。
+
+【CZ】: 没问题，example 实例数据已递交。
