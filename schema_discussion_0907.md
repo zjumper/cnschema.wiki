@@ -60,4 +60,4 @@ CLOSED
 
 【Peng】：@CZ 能给出Example概念的实例数据么？样本数据里只有UseCase的实例数据。
 
-【CZ】: 没问题，example 实例数据已递交。
+【CZ】: 没问题，example 示例数据已递交。
